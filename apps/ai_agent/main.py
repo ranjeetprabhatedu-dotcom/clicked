@@ -10,6 +10,8 @@ from weaviate.classes.query import Filter
 
 try:
     from openai import OpenAI
+import utils.transport
+import utils.session
 except ImportError:  # pragma: no cover - exercised when the dependency is absent
     OpenAI = None  # type: ignore[assignment, misc]
 
